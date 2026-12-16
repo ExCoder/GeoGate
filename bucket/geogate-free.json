@@ -1,0 +1,18 @@
+{
+    "version": "0.1.0-beta.1",
+    "description": "Route one running application through your own proxy. Russian interface. Beta.",
+    "homepage": "https://excoder.github.io/GeoGate/",
+    "license": "Freeware",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ExCoder/GeoGate/releases/download/v0.1.0-beta.1/GeoGate-Free.exe",
+            "hash": "9dd9a407c51c93d91dd98ad1e682c750c55ef24e756db730daf4a9d5e77f2b89"
+        }
+    },
+    "shortcuts": [
+        [
+            "GeoGate-Free.exe",
+            "GeoGate Free"
+        ]
+    ]
+}

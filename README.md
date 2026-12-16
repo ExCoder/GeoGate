@@ -44,3 +44,23 @@ ssh-keygen -Y verify -f allowed_signers -I ExCoder -n geogate-release -s SHA256S
 Отключите приложение, закройте GeoGate и удалите EXE или .app. Для Linux выполните `sudo apt remove geogate-free`. Данные и сетевые компоненты могут остаться. Для очистки пароля снимите галочку авторизации и закройте окно с сохранением настроек либо удалите запись GeoGate Free из системного хранилища. Пути к настройкам указаны в [описании данных](PRIVACY.md). Если Mitmproxy Redirector больше не используется другими приложениями, удалите его через системные настройки расширений macOS и папку программ. Установка Free не отменяет старые правила брандмауэра ProxyTunnel Guard.
 
 Лицензии и исходные материалы сторонних библиотек распространяются в разделе Releases. Модификация и обратная разработка для отладки заменяемых LGPL-компонентов разрешены. Вопросы и замечания можно оставить в Issues без адресов, логинов и паролей.
+
+## Каталоги проекта
+
+Для пользователей пакетных менеджеров есть собственные каталоги GeoGate. Это альтернативный способ загрузки тех же бета-сборок, без проверки официальными магазинами.
+
+Windows x64 с установленным Scoop
+
+```powershell
+scoop bucket add geogate https://github.com/ExCoder/GeoGate
+scoop install geogate/geogate-free
+```
+
+macOS Apple Silicon с установленным Homebrew
+
+```sh
+brew tap excoder/geogate https://github.com/ExCoder/GeoGate
+brew install --cask excoder/geogate/geogate-free
+```
+
+Проверка системы безопасности macOS сохраняется. Linux-пакет можно установить локально через apt по [инструкции](linux.md).
