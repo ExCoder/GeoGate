@@ -56,10 +56,11 @@ scoop bucket add geogate https://github.com/ExCoder/GeoGate
 scoop install geogate/geogate-free
 ```
 
-macOS Apple Silicon с установленным Homebrew
+macOS Apple Silicon с установленным Homebrew. В новых версиях Homebrew нужно подтвердить доверие конкретному пакету. Сначала проверьте [его содержимое](Casks/geogate-free.rb). Если доверяете этому файлу, после добавления каталога выполните команду trust из примера. В версиях без команды trust пропустите эту строку.
 
 ```sh
 brew tap excoder/geogate https://github.com/ExCoder/GeoGate
+brew trust --cask excoder/geogate/geogate-free
 brew install --cask excoder/geogate/geogate-free
 ```
 
