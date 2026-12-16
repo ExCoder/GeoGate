@@ -1,0 +1,65 @@
+name: Check GeoGate Free
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-24.04, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - name: Download release and verify signature
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh release download v0.1.0-beta.1 --repo ExCoder/GeoGate
+          cat > allowed_signers <<'KEY'
+          ExCoder ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICLlK+9mfIkkQ6/ImeRSzM8+u4xZD+9s2Cn9QklsYexs ExCoder GeoGate Free releases
+          KEY
+          ssh-keygen -Y verify -f allowed_signers -I ExCoder -n geogate-release -s SHA256SUMS.sig < SHA256SUMS
+          if command -v sha256sum >/dev/null; then sha256sum -c SHA256SUMS; else shasum -a 256 -c SHA256SUMS; fi
+      - if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $app = Start-Process -FilePath .\GeoGate-Free.exe -PassThru
+          try {
+            for ($i=0; $i -lt 35; $i++) {
+              Start-Sleep 1
+              if ($app.HasExited) { throw "Application exited" }
+              $window = Get-Process GeoGate-Free | Where-Object MainWindowTitle -eq "GeoGate Free"
+              if ($window) { break }
+            }
+            if (!$window -or !$window.Responding) { throw "No GeoGate Free window" }
+            $window.CloseMainWindow()
+          } finally {
+            if (!$app.WaitForExit(5000)) { $app.Kill($true) }
+          }
+      - if: runner.os == 'Linux'
+        run: |
+          dpkg-deb -I geogate*.deb
+          dpkg-deb -x geogate*.deb unpack
+          test -x unpack/opt/geogate-free/_internal/mitmproxy-linux-redirector
+          xvfb-run -a bash -ec '
+            unpack/opt/geogate-free/geogate-free &
+            pid=$!
+            sleep 8
+            xwininfo -root -tree | grep -F "GeoGate Free"
+            kill "$pid"
+          '
+      - if: runner.os == 'macOS'
+        run: |
+          ditto -x -k GeoGate-Free-macOS-arm64.zip .
+          codesign --verify --deep --strict "GeoGate Free.app"
+          "GeoGate Free.app/Contents/MacOS/GeoGate Free" &
+          pid=$!
+          sleep 8
+          kill -0 "$pid"
+          kill "$pid"

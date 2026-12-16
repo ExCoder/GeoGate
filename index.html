@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoGate Free — прокси для одного приложения</title>
+<meta name="description" content="Бесплатная утилита для Windows, macOS и Linux. Подключите выбранное приложение через свой прокси, сохранив обычную сеть для остальных.">
+<link rel="icon" href="pad.svg"><link rel="stylesheet" href="style.css">
+<meta property="og:image" content="https://excoder.github.io/GeoGate/3.png">
+</head><body>
+<header><a class="brand" href="#home"><img width="37" src="pad.svg" alt="">GeoGate <span>Free</span></a>
+<nav><a href="#guide">Как подключить</a><a href="#faq">Помощь</a><a href="#download">Скачать ↓</a></nav></header>
+<main id="home">
+<section class="hero">
+<div><small>Бесплатно &nbsp; / &nbsp; Бета 0.1.0</small>
+<h1>Прокси только <br>для <em>одного</em><br> приложения.</h1>
+<p>Игра — через ваш прокси. Браузер и голосовой чат — через привычное соединение.</p>
+<a class="cta" href="#download">Скачать GeoGate Free &nbsp; ↓</a>
+<div class="sub">Windows &nbsp; · &nbsp; macOS &nbsp; · &nbsp; Linux</div>
+</div>
+<figure><div class="top"><i></i><i></i><i></i>GeoGate Free</div><img src="3.png" alt="GeoGate Free показывает подключение Arcade через TCP. Browser и Chat не выбраны."><figcaption>Окно приложения с демонстрационными данными</figcaption></figure>
+</section>
+<section id="guide"><small>01 &nbsp; / &nbsp; Настройка</small>
+<h2>Один клик после настройки</h2>
+<p>Когда прокси нужен только игре, менять сеть на всём компьютере неудобно. Задайте сервер и выберите приложение. Дальше достаточно нажать «Подключить».</p>
+<div class="steps">
+<article><a href="1.png"><img src="1.png" alt="Начальный экран с полями прокси"></a><h3>1. Добавьте прокси</h3><p>Введите адрес и порт от провайдера. Нажмите «Проверить прокси». Проверка покажет IP сервера.</p></article>
+<article><a href="2.png"><img src="2.png" alt="Выбор Arcade в списке приложений"></a><h3>2. Выберите приложение</h3><p>Откройте игру и отметьте её в списке. У игры и её загрузчика могут быть разные файлы.</p></article>
+<article><a href="3.png"><img src="3.png" alt="Отметка подключения через TCP"></a><h3>3. Нажмите «Подключить»</h3><p>Откройте новое соединение в игре. Оставьте GeoGate открытым. После перезапуска игры подключитесь заново.</p></article>
+</div></section>
+<section id="download"><small>02 &nbsp; / &nbsp; Скачать</small><h2>Выберите свою систему</h2>
+<p>Тестовые сборки. Используйте свой прокси и тестовое приложение. Если система блокирует запуск, оставьте защиту включённой.</p>
+<p>Сборки проходят проверку. Файлы появятся в <a href="https://github.com/ExCoder/GeoGate/releases">GitHub Releases</a>.</p>
+</section>
+<section id="faq"><small>03 &nbsp; / &nbsp; Помощь</small><h2>Перед запуском</h2>
+<details open><summary>Может ли приложение выйти в сеть напрямую?</summary><p>Да. GeoGate Free обрабатывает новые соединения текущих процессов выбранного файла. Ранее открытые соединения, другие процессы и системный DNS могут идти напрямую. Кнопка «Отключить», сбой или закрытие GeoGate возвращают возможность прямого доступа. Блокировки прямого трафика в Free нет.</p></details>
+<details><summary>Какой прокси подойдёт?</summary><p>Для TCP подойдут SOCKS4, SOCKS5 или HTTP CONNECT. Для UDP нужен SOCKS5 с поддержкой UDP ASSOCIATE у провайдера. Подписка и IP в комплект не входят. Используйте программу там, где это разрешено.</p></details>
+<details><summary>Зачем нужны разрешения?</summary><p>Для перенаправления трафика Windows может запросить права администратора для WinDivert, macOS — установку расширения Mitmproxy Redirector, Linux — sudo в терминале для сетевого модуля. Полный маршрут на реальных устройствах во всех трёх системах ещё не подтверждён.</p></details>
+<details><summary>Какие данные передаются?</summary><p>Выбранный прокси обрабатывает направленный через него трафик. По кнопке проверки GeoGate обращается к IPinfo через прокси. Это не проверка адреса самой игры. Настройки остаются на компьютере. Для пароля используются хранилища Windows или macOS, в Linux он действует до закрытия. <a href="https://github.com/ExCoder/GeoGate/blob/main/PRIVACY.md">Подробнее</a></p></details>
+</section></main>
+<footer><span>GeoGate Free · <a href="https://github.com/ExCoder">Alexey @ExCoder</a></span><a href="https://github.com/ExCoder/GeoGate/issues">Сообщить об ошибке ↗</a></footer></body></html>
