@@ -1,5 +1,7 @@
 # GeoGate Free
 
+[English overview](https://excoder.github.io/GeoGate/en.html) · [Ubuntu APT](linux.md)
+
 **Один прокси для одного приложения.** Бесплатная утилита для Windows, macOS и Linux. Автор — [Alexey (@ExCoder)](https://github.com/ExCoder).
 
 [Сборки и контрольные суммы](https://github.com/ExCoder/GeoGate/releases) · [Конфиденциальность](PRIVACY.md) · [Сообщить об ошибке](https://github.com/ExCoder/GeoGate/issues)

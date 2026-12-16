@@ -1,0 +1,16 @@
+Package: geogate-free
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: net
+Maintainer: Alexey <3510267+ExCoder@users.noreply.github.com>
+Depends: sudo, libc6 (>= 2.39), libx11-6, libxrender1, libxft2, libxext6, libfontconfig1, libxss1, libgcc-s1, libstdc++6, zlib1g
+Filename: pool/geogate-free_0.1.0_amd64.deb
+Size: 22213428
+MD5sum: 01b0759615bc8348b3761182cf1d27c1
+SHA1: 7bb643ddabc9d9a6daace8e677144f9858bb25ef
+SHA256: 8caa94c68a1e0641b6b3f187a40b3e2e558cd449be42d7728f421330167b7abe
+SHA512: 14ddc16b90145dde1b7af414600ed06599bbebda731fbed1cb25749f23ae20b0e87fcc1ec0af8d06c37a2d96e55d6dad5983ebab4e6f585306793fca2291575f
+Description: GeoGate Free proxy client for individual applications
+ Desktop utility for routing selected processes through a user-provided proxy.
+

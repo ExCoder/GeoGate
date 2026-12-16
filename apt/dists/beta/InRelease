@@ -1,0 +1,35 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Codename: beta
+Components: main
+Date: Wed, 16 Dec 2026 09:18:29 +0000
+Origin: GeoGate Free
+Suite: beta
+MD5Sum:
+ 78a0c1ce3f92d03804b2cdf27c74ef72              784 main/binary-amd64/Packages
+ 8bc0236d24b23a7b3203dfe04fa9e01d              550 main/binary-amd64/Packages.gz
+SHA1:
+ f735a3e44b0ae168b0f4fc4c04a21d2548fc70a7              784 main/binary-amd64/Packages
+ 372ec4ba725d1f1edb6bd3545a1356aa2b077f5b              550 main/binary-amd64/Packages.gz
+SHA256:
+ 503557d9d684f4ae8b9fc7173dcf9bede44b0cd5ab56965f4174ebe9ee2accc6              784 main/binary-amd64/Packages
+ 2ea10e1cc614e29cddd71dbd3f95105c3eec84fcc08b9c5b8bb60ba3720b59d2              550 main/binary-amd64/Packages.gz
+SHA512:
+ 725dda98c72039b791bce4596efd71abecc5a54f0a1b83f4b35f6aa9129d0b23aa2557cd633bd67d4464084d82048039de53dd32531a4f70f11966ae2d4bd59a              784 main/binary-amd64/Packages
+ 0bde6f0d0a5461298819c663ff02c66323f8dd363b77159bc9a8b235f90ac62dadf2677f285a6146c19971965ec158b85949151f6456d9302003403ca4f4c93d              550 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCAAdFiEENjCRq16nQX/ot1DyXDaVu/hlx5kFAmsiV98ACgkQXDaVu/hl
+x5noxQwAt9+sA/8NP/8d+P4hms0rgoFO0fj+rGyXWwiMjJXWZd8r/gzZ//6N4IC5
+uYwUkiRKupUM74WkTijEqv8iGd1vxMN7w39vEyBVwW9h8XGGOIIKK/g/s7IdBi82
+z3n7ggT67tS5pNKazkcYxKk46A9ff9W2D63POi/y6YZVc5dW8lD47duLWHn2kjau
+wMpoXqsQ1YWQTKyKsJBm+cvnDwLTYey2LJ0+vY4DH9qylc38BRUsWxImIlbtrSUM
+UT+YVUotO/e5EgkpYZgN3Ek1Jk8S05nLHCcqapbHJx9wyTXUxgNzDCYAOhNVPQaV
+iX7wXU0hGCdC0+9MLQEwMvCRf9LMIEBmLwSDFvP2wtCimMPo8AfrUR9jBBQlylle
+yun3uqNNk7ziwBoIBuRi2jBfRGYtuk7+rOqT+Rm38LhZoubRsw9jd1EG6duzRi6m
+CiBSEKUfnV6ENnALTcyONOIYVD/tEQxMnj/8CZYN44kpFu9UuFGSwcQCV2yADan5
+n2I545er
+=iBoD
+-----END PGP SIGNATURE-----
